@@ -65,6 +65,30 @@
             }
           },
           {
+            "id": "34c0fc306c90be93",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notas de Lançamento 1.15.0"
+            }
+          },
+          {
+            "id": "98069542df24b216",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notas de Lançamento 1.15.1"
+            }
+          },
+          {
             "id": "348c623a7557e191",
             "type": "leaf",
             "state": {
@@ -91,7 +115,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       },
       {
         "id": "31dee2ddd3b3934e",
@@ -104,7 +128,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00 - Caixa de entrada/Sem título 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -304,7 +327,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "101a0028f97e2f71",
+  "active": "98069542df24b216",
   "lastOpenFiles": [
     "BOTW_Trofeus_v2_1.md",
     "00 - Caixa de entrada/Sem título 1.md",
