@@ -6,6 +6,19 @@
   "sessionStorage": "data",
   "sessions": [
     {
+      "start": "2026-12-22T15:08:50.525Z",
+      "total": 0,
+      "drafts": {
+        "02 - Projetos/DDLC Secrets/Index.md": {
+          "total": 0,
+          "scenes": {
+            "casa-escola": 0,
+            "escola": 0
+          }
+        }
+      }
+    },
+    {
       "start": "2026-12-14T19:40:31.614Z",
       "total": 0,
       "drafts": {
@@ -382,25 +395,6 @@
           "total": 0,
           "scenes": {
             "1. casa": 0
-          }
-        }
-      }
-    },
-    {
-      "start": "2026-09-14T04:09:48.225Z",
-      "total": 0,
-      "drafts": {
-        "Longform/Emerald Eyes/Index.md": {
-          "total": 0,
-          "scenes": {
-            "1. casa": 0
-          }
-        },
-        "Longform/Beyond Reality/Index.md": {
-          "total": 0,
-          "scenes": {
-            "Beyond Reality": 0,
-            "Inicio": 0
           }
         }
       }
